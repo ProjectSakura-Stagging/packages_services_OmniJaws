@@ -130,6 +130,8 @@
     <string name="omnijaws_weather_widget">Weather Widget</string>
     <string name="omnijaws_weather_widget_desc">Displays current weather information and forecasts.</string>
 
+    <string name="omnijaws_weather_pebble_widget">Weather Pebble Widget</string>
+    <string name="omnijaws_weather_pebble_widget_desc">Displays current weather in a compact pebble widget.</string>
     <!-- Weather Providers -->
     <string name="omnijaws_provider_openweathermap" translatable="false">OpenWeatherMap</string>
     <string name="omnijaws_provider_metnorway" translatable="false">MET Norway</string>
@@ -139,4 +141,26 @@
 
     <!-- Visual Crossing API key preference title -->
     <string name="omnijaws_visual_crossing_key" translatable="false">Visual Crossing API key</string>
+    <!-- Error states and actions -->
+    <string name="omnijaws_error_api_key_missing">API key missing</string>
+    <string name="omnijaws_error_api_key_missing_summary">Set up an API key in settings to fetch weather data.</string>
+    <string name="omnijaws_error_location_services_off">Location services disabled</string>
+    <string name="omnijaws_error_location_services_off_summary">Enable location services to update your weather.</string>
+    <string name="omnijaws_error_location_permission">Location permission required</string>
+    <string name="omnijaws_error_location_permission_summary">Grant location permission to update your weather.</string>
+    <string name="omnijaws_error_custom_location_missing">Location not set</string>
+    <string name="omnijaws_error_custom_location_missing_summary">Choose a location to fetch weather for.</string>
+    <string name="omnijaws_error_network">Network error</string>
+    <string name="omnijaws_error_location">Location error</string>
+    <string name="omnijaws_error_disabled">Weather service disabled</string>
+    <string name="omnijaws_action_open_location_settings">Location settings</string>
+    <string name="omnijaws_action_grant_location_permission">Grant permission</string>
+    <string name="omnijaws_action_choose_location">Choose location</string>
+    <string name="omnijaws_action_pick_location">Pick location</string>
+    <string name="omnijaws_service_progress">Updating...</string>
+    <string name="omnijaws_grant_background_location_title">Allow background location</string>
+    <string name="omnijaws_grant_background_location_summary">Allow location access in the background for automatic updates.</string>
+    <string name="omnijaws_unit_km" translatable="false">km</string>
+    <string name="omnijaws_unit_mi" translatable="false">mi</string>
+    <string name="omnijaws_hourly_now">Now</string>
 </resources>
